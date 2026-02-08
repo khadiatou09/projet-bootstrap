@@ -1,0 +1,25 @@
+.hero{
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+height: 90vh;
+background:url('assets/Brazil\ is\ a\ vibrant\ country\ with\ a\ rich\ culture\,\ stunning\ landscapes\,\ and\ delicious\ cuisine_\ Explore\ its\ diverse\ reg.\ Plan\ your\ trip\ to\ Brazil\ today!\ Check\ our\ website\ for\ the\ best\ informations\ before\ your\ next\ trip__')
+}
+
+.ndour{
+
+  display: flex;
+  justify-content: center;
+  font-size: medium;
+}
+
+.card1{
+    display: flex;
+    justify-content: space-around;
+}
+
+.khadija{
+    display: flex;
+    justify-content: center;
+}
